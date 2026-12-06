@@ -10049,3 +10049,12 @@
 2026-12-05 16:50:20,177 | + 459 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt
 2026-12-05 16:50:20,190 | + 500 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt
 2026-12-05 16:51:05,456 | 🎉 Сборка завершена!
+2026-12-06 01:31:01,938 | 🧹 Очищаем папки (кроме hysteria2)...
+2026-12-06 01:31:01,939 | Найдено 81 ссылок. Начинаем скачивание...
+2026-12-06 01:31:44,020 | + 78 конфигов из https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/h
+2026-12-06 01:31:44,073 | + 375 конфигов из https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/Hy
+2026-12-06 01:31:44,091 | + 500 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt
+2026-12-06 01:31:44,096 | + 56 конфигов из https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/ma
+2026-12-06 01:31:44,139 | + 445 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt
+2026-12-06 01:31:44,155 | + 188 конфигов из https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/sub
+2026-12-06 01:33:01,251 | 🎉 Сборка завершена!
