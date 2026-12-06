@@ -2,8 +2,6 @@ vless://5331340c-ef91-404a-92ed-454bf85efe01@130.49.218.26:47222?type=xhttp&head
 hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?insecure=1&sni=szqbx-ru-77dc.my-fade.cloud#@OutlineReleasedKey
 hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud#@OutlineReleasedKey
 hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud&insecure=1&allowInsecure=1#@V2ray_Collector
-hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-11
-hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?insecure=1&sni=szqbx-ru-77dc.my-fade.cloud#%5BOpenRay%5D%20%F0%9F%87%AC%F0%9F%87%A7GB-129
-hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@94.198.220.229:443?sni=kz1.my-cdn.org&alpn=h3&insecure=0#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-56
-hy2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-173
+hy2://41edb44c8e@103.88.243.142:11592/?insecure=1&sni=srv-17e124.21freedom.net#🇷🇺238385
+hy2://41edb44c8e@103.88.243.142:11592/?insecure=1&sni=srv-17e124.21freedom.net#🇷🇺238385 | ⚡️Telegram = t.me/SOSkeyNET
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#🇷🇺 Join+Telegram:@Farah_VPN 🇷🇺
