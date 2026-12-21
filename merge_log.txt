@@ -10390,3 +10390,13 @@
 2026-12-21 03:58:41,580 | + 449 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt
 2026-12-21 03:58:41,617 | + 500 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt
 2026-12-21 03:59:43,400 | 🎉 Сборка завершена!
+2026-12-21 11:33:01,629 | 🧹 Очищаем папки (кроме hysteria2)...
+2026-12-21 11:33:01,629 | Найдено 81 ссылок. Начинаем скачивание...
+2026-12-21 11:33:38,121 | + 205 конфигов из https://gitverse.ru/api/repos/ru-wbl/wl/raw/branch/master/RosTun/utf-8
+2026-12-21 11:33:38,253 | + 298 конфигов из https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/Hy
+2026-12-21 11:33:38,355 | + 188 конфигов из https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/sub
+2026-12-21 11:33:43,696 | + 7 конфигов из https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/h
+2026-12-21 11:33:43,706 | + 500 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt
+2026-12-21 11:33:43,723 | + 442 конфигов из https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt
+2026-12-21 11:33:43,781 | + 8 конфигов из https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/ma
+2026-12-21 11:34:41,028 | 🎉 Сборка завершена!
